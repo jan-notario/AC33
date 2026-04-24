@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\AC33\bin\Debug\net9.0\AC33.exe
+C:\Users\User\Desktop\AC33\bin\Debug\net9.0\AC33.deps.json
+C:\Users\User\Desktop\AC33\bin\Debug\net9.0\AC33.runtimeconfig.json
+C:\Users\User\Desktop\AC33\bin\Debug\net9.0\AC33.dll
+C:\Users\User\Desktop\AC33\bin\Debug\net9.0\AC33.pdb
+C:\Users\User\Desktop\AC33\obj\Debug\net9.0\AC33.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\AC33\obj\Debug\net9.0\AC33.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\AC33\obj\Debug\net9.0\AC33.AssemblyInfo.cs
+C:\Users\User\Desktop\AC33\obj\Debug\net9.0\AC33.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\AC33\obj\Debug\net9.0\AC33.dll
+C:\Users\User\Desktop\AC33\obj\Debug\net9.0\refint\AC33.dll
+C:\Users\User\Desktop\AC33\obj\Debug\net9.0\AC33.pdb
+C:\Users\User\Desktop\AC33\obj\Debug\net9.0\AC33.genruntimeconfig.cache
+C:\Users\User\Desktop\AC33\obj\Debug\net9.0\ref\AC33.dll
